@@ -125,6 +125,9 @@
                   <app-icon [name]="link.href.includes('github.com') ? 'github' : 'external'" [size]="14" />
                   {{ link.label }}
                 </a>
+                @if (link.note) {
+                  <p class="link-note">{{ link.note }}</p>
+                }
               }
             </div>
           }
@@ -174,6 +177,9 @@
                     <app-icon [name]="link.href.includes('github.com') ? 'github' : 'external'" [size]="14" />
                     {{ link.label }}
                   </a>
+                  @if (link.note) {
+                    <p class="link-note">{{ link.note }}</p>
+                  }
                 }
               </div>
             }

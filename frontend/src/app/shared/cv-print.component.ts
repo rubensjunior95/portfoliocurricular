@@ -60,6 +60,9 @@ import { PortfolioService, SITE_URL } from '../core/portfolio.service';
               }
               @for (link of exp.links ?? []; track link.href) {
                 <p><a [href]="link.href">{{ link.label }}: {{ link.href }}</a></p>
+                @if (link.note) {
+                  <p>{{ link.note }}</p>
+                }
               }
             </div>
           }

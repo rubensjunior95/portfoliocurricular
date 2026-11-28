@@ -82,6 +82,7 @@ export interface Experience {
 export interface ImpactLink {
   label: string;
   href: string;
+  note?: string;
 }
 
 export interface Impact {

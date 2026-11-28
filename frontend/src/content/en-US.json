@@ -139,15 +139,8 @@
           },
           {
             "label": "Framefy · Live demo",
-            "href": "https://www.framefystudio.com"
-          },
-          {
-            "label": "Framefy · GitHub Front",
-            "href": "https://github.com/framefystudio/framefy_frontend"
-          },
-          {
-            "label": "Framefy · GitHub Back",
-            "href": "https://github.com/framefystudio/framefy_backend"
+            "href": "https://www.framefystudio.com",
+            "note": "User: demo@framefystudio.com · Password: DemoFramefy2026!"
           },
           {
             "label": "MasterClass · Live app (login)",
@@ -314,15 +307,8 @@
         "links": [
           {
             "label": "Live demo",
-            "href": "https://www.framefystudio.com"
-          },
-          {
-            "label": "GitHub Front",
-            "href": "https://github.com/framefystudio/framefy_frontend"
-          },
-          {
-            "label": "GitHub Back",
-            "href": "https://github.com/framefystudio/framefy_backend"
+            "href": "https://www.framefystudio.com",
+            "note": "User: demo@framefystudio.com · Password: DemoFramefy2026!"
           }
         ]
       }
