@@ -15,6 +15,10 @@ export interface Profile {
   linkedinDisplay: string;
   github: string;
   githubDisplay: string;
+  instagram: string;
+  instagramDisplay: string;
+  facebook: string;
+  facebookDisplay: string;
   siteDisplay: string;
 }
 

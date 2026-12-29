@@ -5,6 +5,7 @@
 # GitHub pode atrasar o schedule alguns minutos — por isso o intervalo é 5 min
 # (a Render dorme após 15 min sem tráfego).
 # Workflows agendados param após 60 dias sem atividade no repositório.
+# 429 é limite temporário de requisições: espera e tenta de novo, sem falhar na hora.
 
 name: Keep Render awake
 
@@ -16,20 +17,31 @@ on:
 jobs:
   ping:
     runs-on: ubuntu-latest
-    timeout-minutes: 3
+    timeout-minutes: 12
     steps:
       - name: Ping /api/health until the API is up
         env:
           HEALTH_URL: https://portfolio-curricular-api.onrender.com/api/health
         run: |
           set -euo pipefail
-          for i in $(seq 1 8); do
-            body="$(curl -fsS --max-time 90 "$HEALTH_URL" || true)"
-            if printf '%s' "$body" | grep -q '"status"[[:space:]]*:[[:space:]]*"UP"'; then
+          for i in $(seq 1 12); do
+            response="$(curl -sS --max-time 90 -w $'\n%{http_code}' "$HEALTH_URL" || true)"
+            code="${response##*$'\n'}"
+            body="${response%$'\n'*}"
+            if [ "$code" = "200" ] && printf '%s' "$body" | grep -q '"status"[[:space:]]*:[[:space:]]*"UP"'; then
               echo "API is UP"
               exit 0
             fi
-            echo "Attempt $i: still waking, retrying in 10s..."
+            if [ "$code" = "429" ]; then
+              wait=$((i * 15))
+              if [ "$wait" -gt 60 ]; then
+                wait=60
+              fi
+              echo "Attempt $i: rate limited (429), waiting ${wait}s..."
+              sleep "$wait"
+              continue
+            fi
+            echo "Attempt $i: status ${code:-none}, still waking, retrying in 10s..."
             sleep 10
           done
           echo "API did not become healthy in time"

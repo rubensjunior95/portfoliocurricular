@@ -30,6 +30,12 @@ import { PortfolioService, SITE_URL } from '../core/portfolio.service';
               <a [href]="c.profile.github">{{ c.cv.githubLabel }}: {{ c.profile.github }}</a>
             </li>
             <li>
+              <a [href]="c.profile.instagram">Instagram: {{ c.profile.instagram }}</a>
+            </li>
+            <li>
+              <a [href]="c.profile.facebook">Facebook: {{ c.profile.facebook }}</a>
+            </li>
+            <li>
               <a [href]="siteUrl(c)">{{ c.cv.webLabel }}: {{ siteUrl(c) }}</a>
             </li>
           </ul>

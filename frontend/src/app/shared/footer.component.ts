@@ -25,6 +25,8 @@ import { PortfolioService } from '../core/portfolio.service';
         <div class="footer-links">
           <a [href]="c.profile.linkedin" target="_blank" rel="noreferrer">LinkedIn</a>
           <a [href]="c.profile.github" target="_blank" rel="noreferrer">{{ c.profile.githubDisplay }}</a>
+          <a [href]="c.profile.instagram" target="_blank" rel="noreferrer">Instagram</a>
+          <a [href]="c.profile.facebook" target="_blank" rel="noreferrer">Facebook</a>
           <a [href]="'mailto:' + c.profile.email">{{ c.profile.email }}</a>
         </div>
         <p class="footer-rights">© {{ year }} {{ c.footer.rights }}</p>

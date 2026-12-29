@@ -1,6 +1,6 @@
 import { ChangeDetectionStrategy, Component, Input } from '@angular/core';
 
-export type IconName = 'whatsapp' | 'mail' | 'linkedin' | 'github' | 'pin' | 'download' | 'arrow' | 'external';
+export type IconName = 'whatsapp' | 'mail' | 'linkedin' | 'github' | 'instagram' | 'facebook' | 'pin' | 'download' | 'arrow' | 'external';
 
 @Component({
   selector: 'app-icon',
@@ -21,6 +21,12 @@ export type IconName = 'whatsapp' | 'mail' | 'linkedin' | 'github' | 'pin' | 'do
       @case ('github') {
         <svg viewBox="0 0 24 24" [attr.width]="size" [attr.height]="size"><path fill="currentColor" d="M12 2.2a9.8 9.8 0 0 0-3.1 19.1c.5.1.7-.2.7-.5v-1.6c-2.7.6-3.3-1.2-3.3-1.2-.4-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1 2.8.8.1-.6.3-1 .6-1.3-2.2-.2-4.4-1.1-4.4-4.8 0-1.1.4-1.9 1-2.6-.1-.3-.4-1.2.1-2.5 0 0 .8-.3 2.7 1a9.3 9.3 0 0 1 4.8 0c1.9-1.3 2.7-1 2.7-1 .5 1.3.2 2.2.1 2.5.6.7 1 1.5 1 2.6 0 3.7-2.3 4.6-4.5 4.8.4.3.7.9.7 1.8v2.6c0 .3.2.6.7.5A9.8 9.8 0 0 0 12 2.2z"/></svg>
       }
+      @case ('instagram') {
+        <svg class="stroke" viewBox="0 0 24 24" [attr.width]="size" [attr.height]="size"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.8" fill="currentColor" stroke="none"/></svg>
+      }
+      @case ('facebook') {
+        <svg viewBox="0 0 24 24" [attr.width]="size" [attr.height]="size"><path fill="currentColor" d="M14.2 8.2V6.6c0-.7.5-1.2 1.2-1.2H17V3h-2.2C12.5 3 11 4.6 11 6.8v1.4H9v2.6h2V21h3.2v-10.2h2.3l.4-2.6h-2.7z"/></svg>
+      }
       @case ('pin') {
         <svg class="stroke" viewBox="0 0 24 24" [attr.width]="size" [attr.height]="size"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.2"/></svg>
       }
@@ -33,10 +39,20 @@ export type IconName = 'whatsapp' | 'mail' | 'linkedin' | 'github' | 'pin' | 'do
       @case ('external') {
         <svg class="stroke" viewBox="0 0 24 24" [attr.width]="size" [attr.height]="size"><path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></svg>
       }
+      @default {
+        @switch (this.unreachable(name)) {
+          @case (true) {}
+        }
+      }
     }
   `,
 })
 export class IconComponent {
   @Input({ required: true }) name!: IconName;
   @Input() size = 16;
+
+  unreachable(value: never): true {
+    void value;
+    return true;
+  }
 }

@@ -294,6 +294,20 @@
             <span class="contact-value">{{ c.profile.githubDisplay }}</span>
           </span>
         </a>
+        <a [href]="c.profile.instagram" target="_blank" rel="noreferrer" class="contact-row">
+          <span class="contact-icon"><app-icon name="instagram" /></span>
+          <span class="contact-copy">
+            <span class="contact-label">Instagram</span>
+            <span class="contact-value">{{ c.profile.instagramDisplay }}</span>
+          </span>
+        </a>
+        <a [href]="c.profile.facebook" target="_blank" rel="noreferrer" class="contact-row">
+          <span class="contact-icon"><app-icon name="facebook" /></span>
+          <span class="contact-copy">
+            <span class="contact-label">Facebook</span>
+            <span class="contact-value">{{ c.profile.facebookDisplay }}</span>
+          </span>
+        </a>
         <div class="contact-row static">
           <span class="contact-icon"><app-icon name="pin" /></span>
           <span class="contact-copy">
