@@ -1,6 +1,6 @@
 import { ChangeDetectionStrategy, Component, Input } from '@angular/core';
 
-export type IconName = 'whatsapp' | 'mail' | 'linkedin' | 'github' | 'instagram' | 'facebook' | 'pin' | 'download' | 'arrow' | 'external';
+export type IconName = 'whatsapp' | 'mail' | 'linkedin' | 'github' | 'instagram' | 'facebook' | 'pin' | 'download' | 'arrow' | 'external' | 'copy';
 
 @Component({
   selector: 'app-icon',
@@ -38,6 +38,9 @@ export type IconName = 'whatsapp' | 'mail' | 'linkedin' | 'github' | 'instagram'
       }
       @case ('external') {
         <svg class="stroke" viewBox="0 0 24 24" [attr.width]="size" [attr.height]="size"><path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></svg>
+      }
+      @case ('copy') {
+        <svg class="stroke" viewBox="0 0 24 24" [attr.width]="size" [attr.height]="size"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
       }
       @default {
         @switch (this.unreachable(name)) {

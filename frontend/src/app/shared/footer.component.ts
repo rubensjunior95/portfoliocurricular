@@ -18,6 +18,7 @@ import { PortfolioService } from '../core/portfolio.service';
         </div>
         <nav class="footer-nav" [attr.aria-label]="c.nav.home">
           <a [routerLink]="portfolio.homePath()" fragment="sobre">{{ c.nav.about }}</a>
+          <a [routerLink]="portfolio.homePath()" fragment="kodeskill">{{ c.nav.company }}</a>
           <a [routerLink]="portfolio.homePath()" fragment="experiencia">{{ c.nav.experience }}</a>
           <a [routerLink]="portfolio.servicesPath()">{{ c.nav.services }}</a>
           <a [routerLink]="portfolio.homePath()" fragment="contato">{{ c.nav.contact }}</a>

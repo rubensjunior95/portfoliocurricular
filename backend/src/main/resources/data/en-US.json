@@ -19,7 +19,9 @@
     "instagramDisplay": "instagram.com/rubensflorentinofreitasjunior",
     "facebook": "https://www.facebook.com/rubensffreitasjunior/",
     "facebookDisplay": "facebook.com/rubensffreitasjunior",
-    "shortName": "Rubens Junior"
+    "shortName": "Rubens Junior",
+    "instagramHandle": "@rubensflorentinofreitasjunior",
+    "facebookHandle": "rubensffreitasjunior"
   },
   "meta": {
     "homeTitle": "Rubens Junior | Senior Fullstack Software Engineer",
@@ -43,7 +45,8 @@
     "chooseCvLanguage": "Download ATS CV in:",
     "openMenu": "Open navigation menu",
     "main": "Main",
-    "skip": "Skip to content"
+    "skip": "Skip to content",
+    "company": "Kodeskill"
   },
   "hero": {
     "location": "Americana, SP · Brazil",
@@ -73,7 +76,8 @@
       }
     ],
     "photoAlt": "Rubens Florentino Freitas Junior",
-    "availability": "Brazilian citizen. Open to full-time employment (direct or via Employer of Record) or B2B contractor roles, remote from Brazil (BRT, overlap with US Eastern). Relocation only with employer-sponsored visa."
+    "availability": "Brazilian citizen. Open to full-time employment (direct or via Employer of Record) or B2B contractor roles, remote from Brazil (BRT, overlap with US Eastern). Relocation only with employer-sponsored visa.",
+    "ctaServices": "View services"
   },
   "about": {
     "eyebrow": "About",
@@ -241,7 +245,10 @@
           "PostgreSQL"
         ]
       }
-    ]
+    ],
+    "lead": "Kodeskill is the current work. Earlier roles built the repertoire used on client projects.",
+    "moreStack": "Show more technologies",
+    "lessStack": "Show less"
   },
   "impact": {
     "eyebrow": "Impact",
@@ -487,8 +494,8 @@
   },
   "contact": {
     "eyebrow": "Contact",
-    "title": "Hiring or need a senior engineer? Let's talk.",
-    "body": "Brazilian citizen. Open to full-time employment (direct or via Employer of Record) or B2B contractor roles, remote from Brazil (BRT, overlap with US Eastern). Relocation only with employer-sponsored visa. Reach out through whichever channel you prefer.",
+    "title": "Let's talk.",
+    "body": "For a full-time or B2B role, or for a Kodeskill project. Remote from Americana/SP, Brazil (BRT). Relocation only with an employer-sponsored visa. Reach out through whichever channel you prefer.",
     "email": "Email",
     "location": "Location",
     "locationValue": "Americana — SP, Brazil",
@@ -496,7 +503,11 @@
     "downloadPdf": "Download ATS Resume (PDF)",
     "downloadPdfAria": "Download ATS resume — choose language to print",
     "qrHint": "Point your camera to chat on WhatsApp",
-    "qrAlt": "QR Code for Rubens Florentino's WhatsApp"
+    "qrAlt": "QR Code for Rubens Florentino's WhatsApp",
+    "copyEmail": "Copy email",
+    "copiedEmail": "Email copied",
+    "directLabel": "Direct contact",
+    "socialLabel": "Social"
   },
   "cv": {
     "headline": "Senior Fullstack Software Engineer | React · Node.js · Java · PostgreSQL · Docker · Applied AI",
@@ -523,7 +534,7 @@
     "eyebrow": "Services",
     "titleBefore": "Tailored technology",
     "titleAccent": "solutions",
-    "intro": "From strategy to execution. I combine business vision, engineering and development to deliver real results — in one-off projects or long-term partnerships.",
+    "intro": "Kodeskill delivers tailored solutions for companies, founders, and users. From strategy to execution, with business vision, engineering, and development.",
     "ctaTitle": "Let's talk about your project",
     "ctaBody": "Tell me a bit about your business challenge, and within a few days I'll get back to you with a clear, objective proposal.",
     "otherContacts": "Other contacts",
@@ -591,5 +602,27 @@
         ]
       }
     ]
+  },
+  "company": {
+    "eyebrow": "Kodeskill",
+    "title": "My software house, in Americana.",
+    "body": "Since 03/2025 I have been delivering practical systems, automations, and AI products to companies, founders, and users. The repertoire from RCM, WEG, and Legacy goes into every delivery.",
+    "since": "Since 03/2025",
+    "location": "Americana — SP, Brazil",
+    "offers": [
+      {
+        "title": "Custom systems",
+        "body": "Applications, APIs, and products built around the client’s operation."
+      },
+      {
+        "title": "Automations",
+        "body": "Flows that take repetitive work out of spreadsheets, WhatsApp, and internal processes."
+      },
+      {
+        "title": "Applied AI",
+        "body": "Model integration in products and routines, with data and deployment."
+      }
+    ],
+    "cta": "See Kodeskill services"
   }
 }

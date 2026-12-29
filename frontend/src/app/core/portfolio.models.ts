@@ -17,13 +17,16 @@ export interface Profile {
   githubDisplay: string;
   instagram: string;
   instagramDisplay: string;
+  instagramHandle: string;
   facebook: string;
   facebookDisplay: string;
+  facebookHandle: string;
   siteDisplay: string;
 }
 
 export interface Nav {
   about: string;
+  company: string;
   services: string;
   experience: string;
   impact: string;
@@ -50,6 +53,7 @@ export interface Hero {
   availability: string;
   ctaEmail: string;
   ctaTalk: string;
+  ctaServices: string;
   stats: { k: string; v: string }[];
   photoAlt: string;
 }
@@ -80,7 +84,19 @@ export interface Experience {
   title: string;
   lead?: string;
   stackLabel: string;
+  moreStack: string;
+  lessStack: string;
   items: ExperienceItem[];
+}
+
+export interface Company {
+  eyebrow: string;
+  title: string;
+  body: string;
+  since: string;
+  location: string;
+  offers: { title: string; body: string }[];
+  cta: string;
 }
 
 export interface ImpactLink {
@@ -134,6 +150,10 @@ export interface Contact {
   location: string;
   locationValue: string;
   whatsappCta: string;
+  copyEmail: string;
+  copiedEmail: string;
+  directLabel: string;
+  socialLabel: string;
   downloadPdf: string;
   downloadPdfAria: string;
   qrHint: string;
@@ -178,6 +198,7 @@ export interface PortfolioContent {
   nav: Nav;
   hero: Hero;
   about: About;
+  company: Company;
   experience: Experience;
   impact: Impact;
   education: Education;

@@ -20,6 +20,9 @@
           <app-icon name="mail" />
           {{ c.hero.ctaEmail }}
         </a>
+        <a [routerLink]="portfolio.servicesPath()" class="btn btn-outline">
+          {{ c.hero.ctaServices }}
+        </a>
         <app-download-cv-menu />
       </div>
       <a [href]="portfolio.whatsappHref()" target="_blank" rel="noreferrer" class="link-primary hero-secondary">
@@ -77,6 +80,28 @@
   </div>
 </section>
 
+<section id="kodeskill" tabindex="-1" class="section-y section-alt">
+  <div class="page-container">
+    <div class="company-panel">
+      <div class="company-copy">
+        <p class="eyebrow">{{ c.company.eyebrow }}</p>
+        <h2>{{ c.company.title }}</h2>
+        <p class="section-description">{{ c.company.body }}</p>
+        <p class="company-meta">{{ c.company.since }} · {{ c.company.location }}</p>
+        <a [routerLink]="portfolio.servicesPath()" class="btn btn-primary">{{ c.company.cta }}</a>
+      </div>
+      <ul class="company-offers">
+        @for (offer of c.company.offers; track offer.title) {
+          <li>
+            <h3>{{ offer.title }}</h3>
+            <p>{{ offer.body }}</p>
+          </li>
+        }
+      </ul>
+    </div>
+  </div>
+</section>
+
 <section id="experiencia" tabindex="-1" class="section-y">
   <div class="page-container narrow">
     <div class="section-heading">
@@ -100,7 +125,10 @@
           <div class="exp-body">
             @for (p of exp.paragraphs; track p) {
               @if (label(p); as part) {
-                <p class="exp-paragraph"><strong>{{ part.label }}:</strong> {{ part.body }}</p>
+                <article class="exp-project">
+                  <h4>{{ part.label }}</h4>
+                  <p>{{ sentence(part.body) }}</p>
+                </article>
               } @else {
                 <p class="exp-paragraph">{{ p }}</p>
               }
@@ -113,10 +141,20 @@
           }
           @if (exp.stack?.length) {
             <ul class="tech-pills exp-stack" [attr.aria-label]="c.experience.stackLabel">
-              @for (tech of exp.stack; track tech) {
+              @for (tech of previewStack(exp.stack); track tech) {
                 <li>{{ tech }}</li>
               }
             </ul>
+            @if (extraStack(exp.stack).length) {
+              <details class="stack-more">
+                <summary>{{ c.experience.moreStack }}</summary>
+                <ul class="tech-pills" [attr.aria-label]="c.experience.stackLabel">
+                  @for (tech of extraStack(exp.stack); track tech) {
+                    <li>{{ tech }}</li>
+                  }
+                </ul>
+              </details>
+            }
           }
           @if (exp.links?.length) {
             <div class="impact-links">
@@ -265,14 +303,21 @@
         <p class="section-description">{{ c.contact.body }}</p>
       </div>
 
+      <p class="contact-group-label">{{ c.contact.directLabel }}</p>
       <div class="contact-rows">
-        <a [href]="'mailto:' + c.profile.email" class="contact-row">
-          <span class="contact-icon"><app-icon name="mail" /></span>
-          <span class="contact-copy">
-            <span class="contact-label">{{ c.contact.email }}</span>
-            <span class="contact-value">{{ c.profile.email }}</span>
-          </span>
-        </a>
+        <div class="contact-row-wrap">
+          <a [href]="'mailto:' + c.profile.email" class="contact-row">
+            <span class="contact-icon"><app-icon name="mail" /></span>
+            <span class="contact-copy">
+              <span class="contact-label">{{ c.contact.email }}</span>
+              <span class="contact-value">{{ c.profile.email }}</span>
+            </span>
+          </a>
+          <button type="button" class="contact-copy-btn" (click)="copyEmail(c.profile.email)" aria-live="polite">
+            <app-icon name="copy" [size]="15" />
+            <span>{{ copied() ? c.contact.copiedEmail : c.contact.copyEmail }}</span>
+          </button>
+        </div>
         <a [href]="portfolio.whatsappHref()" target="_blank" rel="noreferrer" class="contact-row">
           <span class="contact-icon"><app-icon name="whatsapp" /></span>
           <span class="contact-copy">
@@ -294,20 +339,6 @@
             <span class="contact-value">{{ c.profile.githubDisplay }}</span>
           </span>
         </a>
-        <a [href]="c.profile.instagram" target="_blank" rel="noreferrer" class="contact-row">
-          <span class="contact-icon"><app-icon name="instagram" /></span>
-          <span class="contact-copy">
-            <span class="contact-label">Instagram</span>
-            <span class="contact-value">{{ c.profile.instagramDisplay }}</span>
-          </span>
-        </a>
-        <a [href]="c.profile.facebook" target="_blank" rel="noreferrer" class="contact-row">
-          <span class="contact-icon"><app-icon name="facebook" /></span>
-          <span class="contact-copy">
-            <span class="contact-label">Facebook</span>
-            <span class="contact-value">{{ c.profile.facebookDisplay }}</span>
-          </span>
-        </a>
         <div class="contact-row static">
           <span class="contact-icon"><app-icon name="pin" /></span>
           <span class="contact-copy">
@@ -315,6 +346,24 @@
             <span class="contact-value">{{ c.contact.locationValue }}</span>
           </span>
         </div>
+      </div>
+
+      <p class="contact-group-label">{{ c.contact.socialLabel }}</p>
+      <div class="contact-rows">
+        <a [href]="c.profile.instagram" target="_blank" rel="noreferrer" class="contact-row">
+          <span class="contact-icon"><app-icon name="instagram" /></span>
+          <span class="contact-copy">
+            <span class="contact-label">Instagram</span>
+            <span class="contact-value">{{ c.profile.instagramHandle }}</span>
+          </span>
+        </a>
+        <a [href]="c.profile.facebook" target="_blank" rel="noreferrer" class="contact-row">
+          <span class="contact-icon"><app-icon name="facebook" /></span>
+          <span class="contact-copy">
+            <span class="contact-label">Facebook</span>
+            <span class="contact-value">{{ c.profile.facebookHandle }}</span>
+          </span>
+        </a>
       </div>
 
       <div class="contact-ctas">

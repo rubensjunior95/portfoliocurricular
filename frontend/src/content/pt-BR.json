@@ -19,7 +19,9 @@
     "instagramDisplay": "instagram.com/rubensflorentinofreitasjunior",
     "facebook": "https://www.facebook.com/rubensffreitasjunior/",
     "facebookDisplay": "facebook.com/rubensffreitasjunior",
-    "shortName": "Rubens Junior"
+    "shortName": "Rubens Junior",
+    "instagramHandle": "@rubensflorentinofreitasjunior",
+    "facebookHandle": "rubensffreitasjunior"
   },
   "meta": {
     "homeTitle": "Rubens Junior | Engenheiro de Software Fullstack Sênior",
@@ -43,7 +45,8 @@
     "chooseCvLanguage": "Baixar CV ATS em:",
     "openMenu": "Abrir menu de navegação",
     "main": "Principal",
-    "skip": "Pular para o conteúdo"
+    "skip": "Pular para o conteúdo",
+    "company": "Kodeskill"
   },
   "hero": {
     "location": "Americana, SP",
@@ -73,7 +76,8 @@
       }
     ],
     "photoAlt": "Rubens Florentino Freitas Junior",
-    "availability": "Aberto a CLT e contrato B2B, remoto a partir de Americana/SP (fuso BRT). Realocação mediante visto patrocinado pela empresa."
+    "availability": "Aberto a CLT e contrato B2B, remoto a partir de Americana/SP (fuso BRT). Realocação mediante visto patrocinado pela empresa.",
+    "ctaServices": "Ver serviços"
   },
   "about": {
     "eyebrow": "Sobre",
@@ -241,7 +245,10 @@
           "PostgreSQL"
         ]
       }
-    ]
+    ],
+    "lead": "A Kodeskill concentra o trabalho atual. As experiências anteriores formam o repertório usado nos projetos dos clientes.",
+    "moreStack": "Ver mais tecnologias",
+    "lessStack": "Mostrar menos"
   },
   "impact": {
     "eyebrow": "Impacto",
@@ -487,8 +494,8 @@
   },
   "contact": {
     "eyebrow": "Contato",
-    "title": "Contratando ou precisa de um engenheiro sênior? Vamos conversar.",
-    "body": "Aberto a CLT e contrato B2B, remoto a partir de Americana/SP (fuso BRT). Realocação mediante visto patrocinado pela empresa. Escreva pelo canal que preferir.",
+    "title": "Vamos conversar.",
+    "body": "Para uma vaga CLT ou contrato B2B, ou para um projeto da Kodeskill. Remoto a partir de Americana/SP (fuso BRT). Realocação mediante visto patrocinado pela empresa. Escreva pelo canal que preferir.",
     "email": "E-mail",
     "location": "Localização",
     "locationValue": "Americana — SP",
@@ -496,7 +503,11 @@
     "downloadPdf": "Baixar Currículo ATS (PDF)",
     "downloadPdfAria": "Baixar currículo ATS — escolher idioma para imprimir",
     "qrHint": "Aponte a câmera para falar no WhatsApp",
-    "qrAlt": "QR Code para WhatsApp de Rubens Florentino"
+    "qrAlt": "QR Code para WhatsApp de Rubens Florentino",
+    "copyEmail": "Copiar e-mail",
+    "copiedEmail": "E-mail copiado",
+    "directLabel": "Contato direto",
+    "socialLabel": "Redes"
   },
   "cv": {
     "headline": "Engenheiro de Software Fullstack Sênior | React · Node.js · Java · PostgreSQL · Docker · IA aplicada",
@@ -522,7 +533,7 @@
     "eyebrow": "Serviços",
     "titleBefore": "Soluções tecnológicas",
     "titleAccent": "sob medida",
-    "intro": "Da estratégia à execução. Combino visão de negócio, engenharia e desenvolvimento para entregar resultados reais — em projetos pontuais ou parcerias de longo prazo.",
+    "intro": "A Kodeskill entrega soluções sob medida para empresas, empresários e usuários. Da estratégia à execução, com visão de negócio, engenharia e desenvolvimento.",
     "ctaTitle": "Vamos conversar sobre seu projeto?",
     "ctaBody": "Conte um pouco sobre o desafio do seu negócio e em poucos dias retorno com uma proposta clara e objetiva.",
     "otherContacts": "Outros contatos",
@@ -590,5 +601,27 @@
         ]
       }
     ]
+  },
+  "company": {
+    "eyebrow": "Kodeskill",
+    "title": "Minha software house, em Americana.",
+    "body": "Desde 03/2025 levo facilidades a empresas, empresários e usuários: sistemas, automações e produtos com IA. O repertório da RCM, da WEG e da Legacy entra em cada entrega.",
+    "since": "Desde 03/2025",
+    "location": "Americana — SP",
+    "offers": [
+      {
+        "title": "Sistemas sob medida",
+        "body": "Aplicações, APIs e produtos para a operação do cliente."
+      },
+      {
+        "title": "Automações",
+        "body": "Fluxos que tiram trabalho repetitivo de planilhas, WhatsApp e processos internos."
+      },
+      {
+        "title": "IA aplicada",
+        "body": "Integração de modelos em produtos e rotinas, com dados e deploy."
+      }
+    ],
+    "cta": "Ver serviços da Kodeskill"
   }
 }
