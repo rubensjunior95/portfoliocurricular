@@ -26,6 +26,7 @@
     "@angular/platform-browser-dynamic": "^18.2.0",
     "@angular/platform-server": "^18.2.14",
     "@angular/router": "^18.2.0",
+    "@sentry/angular": "^11.30.0",
     "rxjs": "~7.8.0",
     "tslib": "^2.6.0",
     "zone.js": "~0.14.0"
