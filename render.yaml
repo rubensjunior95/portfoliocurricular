@@ -24,3 +24,7 @@ services:
         value: "0.2"
       - key: SENTRY_DSN
         sync: false
+      - key: ACTUATOR_USERNAME
+        value: portfolio-metrics
+      - key: ACTUATOR_PASSWORD
+        sync: false
